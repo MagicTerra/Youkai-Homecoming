@@ -37,7 +37,6 @@ import net.neoforged.neoforge.common.conditions.ModLoadedCondition;
 import vectorwing.farmersdelight.client.recipebook.CookingPotRecipeBookTab;
 import vectorwing.farmersdelight.common.registry.ModItems;
 import vectorwing.farmersdelight.common.tag.CommonTags;
-import vectorwing.farmersdelight.common.tag.ModTags;
 import vectorwing.farmersdelight.data.builder.CookingPotRecipeBuilder;
 import vectorwing.farmersdelight.data.builder.CuttingBoardRecipeBuilder;
 
@@ -293,7 +292,6 @@ public class YHRecipeGen {
 			CookingPotRecipeBuilder.cookingPotRecipe(YHFood.BUN.item.get(), 3, 200, 0.1f)
 					.setRecipeBookTab(CookingPotRecipeBookTab.MEALS)
 					.addIngredient(CommonTags.FOODS_DOUGH)
-					.addIngredient(ModTags.CABBAGE_ROLL_INGREDIENTS)
 					.addIngredient(CommonTags.FOODS_CABBAGE)
 					.addIngredient(CommonTags.FOODS_ONION)
 					.addIngredient(YHCrops.SOYBEAN.getSeed())
@@ -637,7 +635,6 @@ public class YHRecipeGen {
 			unlock(pvd, ShapelessRecipeBuilder.shapeless(RecipeCategory.FOOD, YHFood.BUN.raw.get(), 4)::unlockedBy, Items.WHEAT)
 					.requires(CommonTags.FOODS_DOUGH)
 					.requires(CommonTags.FOODS_DOUGH)
-					.requires(ModTags.CABBAGE_ROLL_INGREDIENTS)
 					.requires(CommonTags.FOODS_CABBAGE)
 					.requires(CommonTags.FOODS_ONION)
 					.requires(YHCrops.SOYBEAN.getSeed())

@@ -12,7 +12,6 @@ import net.minecraft.world.item.Item;
 import net.minecraft.world.level.ItemLike;
 import org.jetbrains.annotations.Nullable;
 import vectorwing.farmersdelight.common.registry.ModEffects;
-import vectorwing.farmersdelight.common.tag.ModTags;
 
 import java.util.List;
 import java.util.Locale;
@@ -30,7 +29,7 @@ public enum YHFood implements ItemLike {
 	),
 	RAW_LAMPREY_FILLET(FoodType.MEAT_SLICE, 1, 0.3f,
 			new EffectEntry(MobEffects.NIGHT_VISION, 1800, 0, 0.5f),
-			YHTagGen.RAW_EEL, ModTags.CABBAGE_ROLL_INGREDIENTS, DietTagGen.PROTEINS.tag
+			YHTagGen.RAW_EEL, DietTagGen.PROTEINS.tag
 	),
 	ROASTED_LAMPREY_FILLET(FoodType.MEAT_SLICE, 6, 0.8f,
 			new EffectEntry(MobEffects.NIGHT_VISION, 1800, 0, 1),
