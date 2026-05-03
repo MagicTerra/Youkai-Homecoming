@@ -6,7 +6,7 @@ plugins {
     id 'idea'
     id 'maven-publish'
     id 'net.neoforged.moddev' version '2.0.80'
-    id 'net.darkhax.curseforgegradle' version '[1.1.24,)'
+    id 'net.darkhax.curseforgegradle' version '[1.1.24,1.2)'
     id "at.stnwtr.gradle-secrets-plugin" version "1.0.1"
     id "com.modrinth.minotaur" version "2.+"
 }
@@ -146,6 +146,9 @@ repositories {
         // Location of the maven that hosts JEI files (and TiC)
         name 'Progwml6 maven'
         url 'https://dvs1.progwml6.com/files/maven'
+        content {
+            includeGroup "mezz.jei"
+        }
     }
 
     maven {
@@ -168,11 +171,11 @@ dependencies {
     implementation "mezz.jei:jei-${jei_minecraft_version}:${jei_version}"
     implementation "top.theillusivec4.curios:curios-neoforge:${curios_version}"
 
-    implementation "curse.maven:farmers-delight-398521:5566383"
+    implementation "curse.maven:farmers-delight-398521:8007613"
     implementation "curse.maven:better-advancements-272515:5511371"
     implementation "dev.xkmc:cuisinedelight:1.2.1-slim"
     implementation "dev.xkmc:fruitsdelight:${fruitsdelight_ver}-slim"
-    compileOnly "curse.maven:thirst-was-taken-679270:5568715"
+    compileOnly "curse.maven:thirst-was-taken-679270:7017923"
     implementation "curse.maven:create-328085:6255497"
 
     compileOnly("com.simibubi.create:create-1.21.1:6.0.1-13") { transitive = false }
