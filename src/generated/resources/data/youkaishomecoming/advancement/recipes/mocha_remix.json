@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "youkaishomecoming:cooking/cappuccino_remix"
+        "recipe": "youkaishomecoming:mocha_remix"
       },
       "trigger": "minecraft:recipe_unlocked"
     }
@@ -26,7 +26,7 @@
   ],
   "rewards": {
     "recipes": [
-      "youkaishomecoming:cooking/cappuccino_remix"
+      "youkaishomecoming:mocha_remix"
     ]
   }
 }

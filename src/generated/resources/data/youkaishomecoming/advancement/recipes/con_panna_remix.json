@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "youkaishomecoming:cooking/mocha_remix"
+        "recipe": "youkaishomecoming:con_panna_remix"
       },
       "trigger": "minecraft:recipe_unlocked"
     }
@@ -26,7 +26,7 @@
   ],
   "rewards": {
     "recipes": [
-      "youkaishomecoming:cooking/mocha_remix"
+      "youkaishomecoming:con_panna_remix"
     ]
   }
 }

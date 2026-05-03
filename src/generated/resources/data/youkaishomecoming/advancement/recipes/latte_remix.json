@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "youkaishomecoming:cooking/affogato_remix"
+        "recipe": "youkaishomecoming:latte_remix"
       },
       "trigger": "minecraft:recipe_unlocked"
     }
@@ -26,7 +26,7 @@
   ],
   "rewards": {
     "recipes": [
-      "youkaishomecoming:cooking/affogato_remix"
+      "youkaishomecoming:latte_remix"
     ]
   }
 }

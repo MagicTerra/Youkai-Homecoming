@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "youkaishomecoming:cooking/macchiato_remix"
+        "recipe": "youkaishomecoming:macchiato_remix"
       },
       "trigger": "minecraft:recipe_unlocked"
     }
@@ -26,7 +26,7 @@
   ],
   "rewards": {
     "recipes": [
-      "youkaishomecoming:cooking/macchiato_remix"
+      "youkaishomecoming:macchiato_remix"
     ]
   }
 }
