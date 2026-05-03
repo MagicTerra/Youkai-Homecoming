@@ -7,7 +7,6 @@
 		"AddItemModifierAccessor",
 		"AddLootTableModifierAccessor",
 		"CookingPotRecipeAccessor",
-		"CookingPotRecipeBuilderMixin",
 		"CuttingBoardRecipeBuilderMixin",
 		"EntityMixin",
 		"ItemAccessor"

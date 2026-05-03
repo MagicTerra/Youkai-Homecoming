@@ -28,11 +28,11 @@ public abstract class CuttingBoardRecipeBuilderMixin {
 	@Final
 	private NonNullList<ChanceResult> results;
 
-	@Inject(at = @At("HEAD"), method = "build(Lnet/minecraft/data/recipes/RecipeOutput;)V", cancellable = true)
+	@Inject(at = @At("HEAD"), method = "save(Lnet/minecraft/data/recipes/RecipeOutput;)V", cancellable = true, remap = false)
 	public void youkaishomcoming$respectModid(RecipeOutput consumerIn, CallbackInfo ci) {
 		ResourceLocation location = BuiltInRegistries.ITEM.getKey(ingredient.getItems()[0].getItem());
 		ResourceLocation res = BuiltInRegistries.ITEM.getKey(results.getLast().stack().getItem());
-		save(consumerIn, res.withPath(location.getPath()));
+		save(consumerIn, res.withPath(location.getPath()).withPrefix("cutting/"));
 		ci.cancel();
 	}
 
